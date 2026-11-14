@@ -4,6 +4,8 @@ function mapserver.post_nodedefs(http, mapserver_url, mapserver_key)
     local count = 0
     local defs = {}
     local mapped_fields = {
+        "groups",
+        "light_source",
         "drawtype",
         "visual_scale",
         "tiles",
