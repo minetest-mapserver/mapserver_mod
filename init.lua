@@ -98,9 +98,10 @@ if http then
 	mapserver.bridge_init()
 
 	-- send nodedefs and media for web-rendering
-	mapserver.post_nodedefs()
-	mapserver.post_media()
-
+	minetest.register_on_mods_loaded(function()
+		mapserver.post_nodedefs()
+		mapserver.post_media()
+	end)
 else
 	mapserver.log("warn", "bridge not active, additional infos will not be visible on the map")
 
